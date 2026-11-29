@@ -1,6 +1,6 @@
 /* Steady Study service worker. Lets the app open with no internet.
    The version and file list are filled in by scripts/build.mjs. */
-var CACHE = 'steady-study-21e627307b64';
+var CACHE = 'steady-study-1fef05f9398e';
 var ASSETS = [
   "./",
   "./about.html",
