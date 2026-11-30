@@ -22,4 +22,4 @@ It is a static site. There is no server, no database, no accounts and no trackin
 
 ## Licences
 
-The app code has no licence yet. Choose one after ownership is settled. The bundled fonts (Atkinson Hyperlegible and Lexend) are under the SIL Open Font License 1.1, and `public/licenses.txt` ships with the site.
+The app code has no licence yet. The bundled fonts (Atkinson Hyperlegible and Lexend) are under the SIL Open Font License 1.1, and `public/licenses.txt` ships with the site.
